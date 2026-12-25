@@ -1,0 +1,330 @@
+:root {
+    --bg-main: #F4F6F9;
+    --bg-card: #FFFFFF;
+    --text-primary: #111827;
+    --text-muted: #6B7280;
+    --accent-primary: #2563EB;
+    --border-subtle: #F59E0B;
+    --red-bg: #FEE2E2;
+    --red-text: #991B1B;
+    --yellow-bg: #FEF9C3;
+    --yellow-text: #854D0E;
+    --green-text: #166534;
+    --green-bg: #DCFCE7;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 16px 0;
+    background-color: var(--bg-main);
+    color: var(--text-primary);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow-x: hidden;
+}
+
+.main-container {
+    width: 80vw;
+    margin: 0 auto;
+    background-color: var(--bg-main);
+}
+
+.Head-section,
+.footer-section {
+    text-align: center;
+    border: 1px solid var(--bg-card);
+    width: 60vw;
+    background-color: var(--bg-card);
+    border-radius: 10px;
+    margin: 0 auto 20px auto;
+    padding: 12px 16px;
+}
+
+.blank-space {
+    margin-bottom: 20px;
+    background-color: var(--bg-main);
+}
+
+.add-task {
+    background-color: var(--bg-card);
+    width: 60vw;
+    margin: 0 auto;
+    border: 1px solid var(--bg-card);
+    border-radius: 10px;
+    padding: 14px;
+}
+
+.add-task-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin: 0 auto;
+}
+
+.task-form-inputgroup {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    flex: 1;
+    min-width: 180px;
+    border: 2px solid var(--bg-main);
+    border-radius: 10px;
+    padding: 6px;
+}
+
+.task-form-inputgroup label {
+    font-size: 14px;
+    font-weight: 800;
+    color: var(--text-primary);
+    text-align: center;
+}
+
+.task-form-inputgroup input,
+.task-form-inputgroup select {
+    padding: 10px 12px;
+    border: 1px solid var(--bg-main);
+    background-color: var(--bg-main);
+    color: var(--text-primary);
+    font-weight: 500;
+    border-radius: 6px;
+}
+
+.task-form-inputgroup-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.task-form-inputgroup-button button {
+    display: block;
+    background-color: var(--accent-primary);
+    font-weight: 900;
+    border: 1px solid var(--accent-primary);
+    border-radius: 5px;
+    padding: 10px 16px;
+    color: var(--bg-card);
+    cursor: pointer;
+}
+
+.priority-high {
+    color: var(--red-text);
+    background-color: var(--red-bg);
+    border: 1px solid var(--red-text);
+    border-radius: 5px;
+}
+
+.priority-low {
+    color: var(--green-text);
+    background-color: var(--green-bg);
+    border: 1px solid var(--green-text);
+    border-radius: 5px;
+}
+
+.priority-medium {
+    color: var(--yellow-text);
+    background-color: var(--yellow-bg);
+    border: 1px solid var(--yellow-text);
+    border-radius: 5px;
+}
+
+.filter-area {
+    background-color: var(--bg-card);
+    width: 60vw;
+    margin: 0 auto;
+    border: 1px solid var(--bg-card);
+    border-radius: 10px;
+    padding: 10px 14px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.button {
+    padding: 6px 14px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn-primary {
+    background-color: var(--accent-primary);
+    color: var(--bg-card);
+    border: 1px solid var(--accent-primary);
+}
+
+.filter-area button {
+    font-size: medium;
+}
+
+.all-task-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 10px auto 0 auto;
+    padding: 0;
+    list-style: none;
+    background-color: var(--bg-card);
+    width: 60vw;
+    border: 1px solid var(--bg-card);
+    border-radius: 10px;
+}
+
+.task-row {
+    display: grid;
+    grid-template-columns: auto 1fr 100px 120px auto;
+    align-items: center;
+    gap: 10px;
+    background-color: var(--bg-card);
+    padding: 14px 18px;
+    border-bottom: 2px solid var(--border-subtle);
+    border-radius: 5px;
+}
+
+.task-description {
+    font-size: medium;
+    color: var(--text-primary);
+    font-weight: 600;
+}
+
+.task-date {
+    color: var(--text-muted);
+    font-size: medium;
+}
+
+.action-button {
+    display: flex;
+    gap: 8px;
+}
+
+.button-edit,
+.button-delete {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 5px;
+    font-size: medium;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.button-edit {
+    background-color: var(--accent-primary);
+    color: var(--bg-card);
+}
+
+.button-delete {
+    background-color: var(--red-text);
+    color: var(--bg-card);
+}
+
+.badge {
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: medium;
+    font-weight: 500;
+    text-align: center;
+}
+
+.badge-high,
+.badge-delay {
+    background-color: var(--red-bg);
+    color: var(--red-text);
+}
+
+.badge-medium,
+.badge-yellow {
+    background-color: var(--yellow-bg);
+    color: var(--yellow-text);
+}
+
+.badge-low,
+.badge-complete {
+    background-color: var(--green-bg);
+    color: var(--green-text);
+}
+
+.task-Complete {
+    text-decoration: line-through;
+}
+
+/* Tablet breakpoint */
+@media (max-width: 768px) {
+    .main-container {
+        width: 94%;
+    }
+
+    .Head-section,
+    .footer-section,
+    .add-task,
+    .filter-area,
+    .all-task-list {
+        width: 100%;
+    }
+
+    .task-row {
+        grid-template-columns: auto 1fr auto;
+    }
+
+    .task-date {
+        grid-column: 2 / 3;
+    }
+
+    .action-button {
+        grid-column: 1 / -1;
+        justify-content: flex-end;
+    }
+}
+
+/* Mobile breakpoint */
+@media (max-width: 600px) {
+    .add-task-form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .task-form-inputgroup {
+        min-width: 0;
+        width: 100%;
+    }
+
+    .task-form-inputgroup-button {
+        width: 100%;
+        padding-right: 0;
+    }
+
+    .task-form-inputgroup-button button {
+        width: 100%;
+    }
+
+    .filter-area {
+        padding: 10px;
+    }
+
+    .filter-area button {
+        flex: 1 1 90px;
+    }
+
+    .task-row {
+        grid-template-columns: auto 1fr;
+        padding: 12px;
+    }
+
+    .badge {
+        justify-self: start;
+        grid-column: 2 / 3;
+    }
+
+    .task-date {
+        grid-column: 2 / 3;
+    }
+
+    .action-button {
+        grid-column: 1 / -1;
+        width: 100%;
+    }
+
+    .action-button button {
+        flex: 1;
+    }
+}
