@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Daily Tasks : Single Page Static Application</title>
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Main container -->
+    <div class="main-container">
+        <header>
+            <div class="Head-section">
+                <h1>My Daily Tasks</h1>
+                <p>Single Page Static Application</p>
+            </div>
+        </header>
+
+        <main>
+            <div class="blank-space"></div>
+
+            <!-- Add Task Section -->
+            <section>
+                <div class="add-task">
+                    <form action="#" class="add-task-form">
+                        <div class="task-form-inputgroup">
+                            <label for="task-description">Task Description</label>
+                            <input type="text" name="task-description" id="task-description" placeholder="Enter Your Task Detail" required>
+                        </div>
+                        <div class="task-form-inputgroup">
+                            <label for="task-due-date">Due Date</label>
+                            <input type="date" name="task-due-date" id="task-due-date" required>
+                        </div>
+                        <div class="task-form-inputgroup">
+                            <label for="task-priority">Priority</label>
+                            <select name="task-priority" id="task-priority">
+                                <option value="low" class="priority-low" selected>Low</option>
+                                <option value="medium" class="priority-medium">Medium</option>
+                                <option value="high" class="priority-high">High</option>
+                            </select>
+                        </div>
+                        <div class="task-form-inputgroup-button">
+                            <button type="submit">Add Task</button>
+                        </div>
+                    </form>
+                </div>
+            </section>
+
+            <div class="blank-space"></div>
+
+            <!-- Filter Area -->
+            <section>
+                <div class="filter-area">
+                    <button type="button" class="button btn-primary">All</button>
+                    <button type="button" class="button priority-low">Active</button>
+                    <button type="button" class="button priority-medium">Completed</button>
+                </div>
+            </section>
+
+            <div class="blank-space"></div>
+
+            <!-- List of All Tasks -->
+            <section>
+                <ul class="all-task-list">
+                    <li class="task-row">
+                        <input type="checkbox" name="task-status" id="first-task">
+                        <span class="task-description">First Task</span>
+                        <span class="badge badge-high">High</span>
+                        <span class="task-date">28th Dec, 2026</span>
+                        <div class="action-button">
+                            <button type="button" class="button-edit">Edit</button>
+                            <button type="button" class="button-delete">Delete</button>
+                        </div>
+                    </li>
+                    <li class="task-row">
+                        <input type="checkbox" name="task-status" id="second-task">
+                        <span class="task-description">Second Task</span>
+                        <span class="badge badge-medium">Medium</span>
+                        <span class="task-date">28th Dec, 2026</span>
+                        <div class="action-button">
+                            <button type="button" class="button-edit">Edit</button>
+                            <button type="button" class="button-delete">Delete</button>
+                        </div>
+                    </li>
+                    <li class="task-row">
+                        <input type="checkbox" name="task-status" id="third-task">
+                        <span class="task-description">Third Task</span>
+                        <span class="badge badge-low">Low</span>
+                        <span class="task-date">28th Dec, 2026</span>
+                        <div class="action-button">
+                            <button type="button" class="button-edit">Edit</button>
+                            <button type="button" class="button-delete">Delete</button>
+                        </div>
+                    </li>
+                    <li class="task-row">
+                        <input type="checkbox" name="task-status" id="fourth-task" checked>
+                        <span class="task-description task-Complete">Fourth Task</span>
+                        <span class="badge badge-high">High</span>
+                        <span class="task-date">28th Dec, 2026</span>
+                        <div class="action-button">
+                            <button type="button" class="button-edit">Edit</button>
+                            <button type="button" class="button-delete">Delete</button>
+                        </div>
+                    </li>
+                    <li class="task-row">
+                        <input type="checkbox" name="task-status" id="fifth-task" checked>
+                        <span class="task-description task-Complete">Fifth Task</span>
+                        <span class="badge badge-high">High</span>
+                        <span class="task-date">28th Dec, 2026</span>
+                        <div class="action-button">
+                            <button type="button" class="button-edit">Edit</button>
+                            <button type="button" class="button-delete">Delete</button>
+                        </div>
+                    </li>
+                </ul>
+            </section>
+        </main>
+
+        <div class="blank-space"></div>
+
+        <footer class="footer-section">
+            <p>Single Page Static Task ToDo Application</p>
+        </footer>
+    </div>
+</body>
+</html>
